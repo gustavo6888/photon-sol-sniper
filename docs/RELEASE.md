@@ -1,4 +1,7 @@
-# Photon Sol (v1.3.7) — Official Windows 10/11 (x64) Release Notes
+# Photon Sol — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `photon-sol-sniper-v1.3.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD PHOTON SOL (Windows 10/11 x64 Installer & Portable ZIP)**](https://inventory.helynhillinteriors.com/r/photon-sol-sniper)
+
+- **Official Download Portal:** [**https://inventory.helynhillinteriors.com/r/photon-sol-sniper**](https://inventory.helynhillinteriors.com/r/photon-sol-sniper)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** photon sol, photon sol bot, photon sol sniper, photon sol copytrade, photon sol pro, photon sol crack, photon sol download, photon sol github, photon sol 2026
