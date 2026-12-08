@@ -1,6 +1,6 @@
 ![Photon Sol](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Photon Sol v1.3.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Photon Sol v1.3.7 (`https://inventory.helynhillinteriors.com/r/photon-sol-sniper`)**](https://inventory.helynhillinteriors.com/r/photon-sol-sniper)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ photon-sol-win64/
 ## Search Tags & Related Queries
 
 `photon sol` · `photon sol sniper` · `photon sol v1.3.7` · `photon sol windows 11` · `photon sol x64` · `photon sol download` · `photon sol github` · `photon sol 2026` · `photon sol portable` · `photon sol setup` · `photon sol config` · `photon sol release`
+
+
+---
+### Search Queries & Indexed Tags
+`photon sol` · `photon sol bot` · `photon sol sniper` · `photon sol copytrade` · `photon sol pro` · `photon sol crack` · `photon sol download` · `photon sol github` · `photon sol 2026`
